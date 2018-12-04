@@ -15,3 +15,7 @@
 
 ![](https://user-images.githubusercontent.com/42545902/49450901-014a3c00-f804-11e8-9b80-aabc22974f32.png)
 
+# GEOMETRIC LAY OUT
+
+![](https://user-images.githubusercontent.com/42545902/49451126-8170a180-f804-11e8-93a8-5d19614d2f07.png)
+
