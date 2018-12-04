@@ -1,6 +1,10 @@
 ![](https://user-images.githubusercontent.com/42545902/49449036-0b6a3b80-f800-11e8-91da-d954795d41d9.png)
-  # PUGH chart    
+  # PUGH chart :    
 ![](https://user-images.githubusercontent.com/42545902/49449266-892e4700-f800-11e8-97f7-540c1d7fc201.png)
+
+
+
+# CLUSTER OF FUNCTIONS AND SUB FUNCTIONS:
 
 
 ![](https://user-images.githubusercontent.com/42545902/49449615-4caf1b00-f801-11e8-9bcd-292835df516c.png)
